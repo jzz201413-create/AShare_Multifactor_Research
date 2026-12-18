@@ -1,0 +1,2 @@
+﻿strategy,start_date,end_date,trading_days,final_nav,total_return,annualized_return,annualized_volatility,sharpe,max_drawdown,benchmark_total_return,excess_total_return,mean_one_way_turnover,total_estimated_cost,blocked_order_count,average_holdings,average_cash_weight
+B_Weekly_Top20,2025-01-03,2026-11-27,460,965031.265176135,-0.03496873482386498,-0.01931085817546052,0.17591839088891098,-0.023013386194954636,-0.22337629199954046,0.06351929245435417,-0.09848802727821915,0.14505823695443162,219676.36295794265,0,20.0,1.723259216483395e-16

@@ -1,0 +1,14 @@
+Provider: C:\Users\却下水晶帘\Desktop\AKShare_Quant\Data\Qlib\pipeline\qfq\e4c25c78959e9c45583d0e1a5216f987138e5f77e4db2d39b209181a15c70e98
+Start date: 2016-12-05
+End date: 2026-11-27
+Label: Ref($close, -2) / Ref($close, -1) - 1
+Feature count: 158
+Instrument count: 100
+Observation count: 241923
+Trading dates: 2424
+Monthly correlation samples: 120
+Qlib kernels: 1
+Pearson IC: vectorized pairwise calculation
+Rank IC: pairwise Spearman rank calculation
+Correlation: monthly sampled cross-sectional Spearman matrices averaged over time
+Total elapsed minutes: 1.02

@@ -1,0 +1,25 @@
+{
+  "version": "v0.3.1",
+  "universe_file": "C:\\Users\\却下水晶帘\\Desktop\\AKShare_Quant\\representative_100.csv",
+  "configured_universe_size": 100,
+  "prediction_matched_symbols": 100,
+  "eligible_symbols_with_raw_qfq_and_predictions": 100,
+  "universe_symbols_without_prediction": [],
+  "prediction_symbols_without_complete_raw_qfq": [],
+  "prediction_rows_after_filter": 45447,
+  "prediction_dates": 459,
+  "loaded_raw_panels": 100,
+  "loaded_qfq_panels": 100,
+  "calendar_source": "benchmark trading dates only",
+  "execution": "signal T close; rebalance T+1 close; hold T+1 close to T+2 close",
+  "cost_assumptions": {
+    "commission_rate": 0.0003,
+    "minimum_commission": 5.0,
+    "transfer_fee_rate": 1e-05,
+    "stamp_duty_rate": 0.0005,
+    "slippage_rate": 0.001
+  },
+  "limit_lock_detection": "heuristic suspected-limit-lock proxy, not exchange-grade execution",
+  "accounting": "weight-based approximation; no share-lot or corporate-action cash ledger",
+  "alpha_decay": "common benchmark-session horizons; missing/suspended observations excluded per horizon"
+}

@@ -1,0 +1,5 @@
+{
+    "run_id": "Run_001_Alpha157_LGBM",
+    "status": "FAILED",
+    "message": "SH000300 benchmark data is missing in this Qlib Provider. Backtest stopped to prevent invalid benchmark results."
+}

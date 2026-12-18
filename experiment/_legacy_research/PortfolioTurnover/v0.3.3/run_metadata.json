@@ -1,0 +1,48 @@
+{
+  "version": "v0.3.3",
+  "configured_universe_size": 100,
+  "prediction_matched_symbols": 100,
+  "eligible_symbols_with_raw_qfq_and_predictions": 100,
+  "universe_symbols_without_prediction": [],
+  "prediction_symbols_without_complete_raw_qfq": [],
+  "prediction_rows": 45447,
+  "prediction_dates": 459,
+  "benchmark_calendar_sessions": 470,
+  "calendar_source": "benchmark trading dates only",
+  "execution": "signal at T close; entry/rebalance at T+1 close; horizon h return ends h benchmark sessions after entry",
+  "holding_horizons_sessions": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    15,
+    20
+  ],
+  "slippage_sensitivity_bps": [
+    0.0,
+    2.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "baseline_slippage_bps": 10.0,
+  "commission_rate": 0.0003,
+  "minimum_commission": 5.0,
+  "transfer_fee_rate": 1e-05,
+  "stamp_duty_rate": 0.0005,
+  "top_k": 20,
+  "signal_diagnostics": "cross-sectional RankIC and top-minus-bottom quintile return; spread is diagnostic, not a shortable strategy",
+  "portfolio_weightings": [
+    "equal",
+    "rank_linear"
+  ],
+  "accounting": "weight-based approximation; no share-lot, board-lot, market-impact calibration, or corporate-action cash ledger",
+  "cost_sensitivity": "only slippage varies; commission, transfer fee, stamp duty and minimum commission remain fixed",
+  "limitations": [
+    "no market-cap-weighted portfolio because no point-in-time market-cap input is required or assumed",
+    "overlapping horizon observations use Newey-West HAC with lag at least h-1",
+    "break-even slippage is linearly interpolated only when zero return is bracketed by tested grid"
+  ]
+}

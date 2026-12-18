@@ -1,0 +1,2 @@
+﻿train_samples,test_samples,tree_count,constant_prediction_trees,single_leaf_test_trees,median_unique_test_leaves,median_largest_leaf_share,median_tree_prediction_std,prediction_unique,prediction_mean,prediction_std,prediction_min,prediction_max
+194382,45447,300,0,0,4529.0,0.0019143177767509407,0.011260023475171833,45447,0.0005209156355280971,0.0021584394320546176,-0.022163191252494833,0.11623743563315232

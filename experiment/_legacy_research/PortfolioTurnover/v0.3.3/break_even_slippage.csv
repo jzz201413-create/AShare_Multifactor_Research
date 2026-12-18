@@ -1,0 +1,8 @@
+﻿holding_horizon_sessions,break_even_slippage_bps,observed_min_slippage_bps,observed_max_slippage_bps,return_at_min_slippage,return_at_max_slippage,break_even_status
+1,,0.0,20.0,-0.11163011763268849,-0.7323395951158944,not_bracketed_by_grid
+2,,0.0,20.0,-0.0549738471575576,-0.5305996755191726,not_bracketed_by_grid
+3,,0.0,20.0,-0.025931375779782218,-0.39101921537276485,not_bracketed_by_grid
+5,7.382964346705234,0.0,20.0,0.1032170439550677,-0.15602772548907407,interpolated_within_grid
+10,,0.0,20.0,0.1661305175063279,0.006952581510424327,not_bracketed_by_grid
+15,,0.0,20.0,0.21062501864969008,0.09515114640743216,not_bracketed_by_grid
+20,,0.0,20.0,0.1020907198753227,0.02838436277086398,not_bracketed_by_grid

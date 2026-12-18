@@ -1,0 +1,2 @@
+﻿strategy,start_date,end_date,trading_days,final_nav,total_return,annualized_return,annualized_volatility,sharpe,max_drawdown,benchmark_total_return,excess_total_return,mean_one_way_turnover,total_estimated_cost,blocked_order_count,average_holdings,average_cash_weight
+D_Turnover_Threshold_50pct,2025-01-03,2026-11-27,460,500619.42120818736,-0.49938057879181263,-0.31548577813265133,0.16472778206366703,-2.216863794832549,-0.5220283346509249,0.0762613595040964,-0.575641938295909,0.6257849742691073,709905.6776781268,0,20.0,1.2550347234893074e-17

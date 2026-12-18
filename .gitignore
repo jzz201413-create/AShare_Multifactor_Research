@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+config.local.*
+*_local.yaml
+*_local.yml
+
+# Logs, temporary files and checkpoints
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.pid
+*.lock
+*.checkpoint
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML experiment tracking / caches
+mlruns/
+mlartifacts/
+.cache/
+.joblib/
+joblib_memmap_*/
+qlib_cache/
+qlib_temp/
+C:/qlib_temp/
+
+# Local market data and databases
+data/raw/
+data/market_data/
+data/processed/
+data/qlib/
+data/database/*.duckdb
+data/database/*.db
+data/database/*.sqlite
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Large trained model artifacts
+*.joblib
+*.pkl
+*.pickle
+*.model
+*.cbm
+*.onnx
+
+# Generated outputs; commit only curated, documented research artifacts
+results/*
+!results/.gitkeep
+experiment/**/Results/
+experiment/**/results/
+experiment/**/output/
+experiment/**/outputs/
+experiment/**/logs/
+experiment/**/artifacts/
+
+# Keep directory placeholders
+!**/.gitkeep

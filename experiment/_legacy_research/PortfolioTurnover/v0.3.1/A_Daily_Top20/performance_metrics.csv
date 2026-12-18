@@ -1,0 +1,2 @@
+﻿strategy,start_date,end_date,trading_days,final_nav,total_return,annualized_return,annualized_volatility,sharpe,max_drawdown,benchmark_total_return,excess_total_return,mean_one_way_turnover,total_estimated_cost,blocked_order_count,average_holdings,average_cash_weight
+A_Daily_Top20,2025-01-03,2026-11-27,460,489313.2313914398,-0.5106867686085602,-0.32399853252398014,0.1647023731573227,-2.2930650555578054,-0.5310521000840864,0.06351929245435417,-0.5742060610629144,0.6406425515092853,721599.4391806326,0,20.0,9.654113257610057e-19
