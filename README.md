@@ -16,6 +16,19 @@ The repository currently contains research assets and code for:
 
 The presence of a script or result file does not imply that every experiment is production-ready or independently validated. Refer to each experiment's own documentation and metadata for its exact sample, assumptions, and status.
 
+## Experimental Research Directions
+
+Beyond conventional static multi-factor modeling, this project also explores adaptive and dynamic factor modeling.
+
+Experimental research includes:
+
+- **Adaptive Factor Selection:** Walk-forward selection based on previously realized forecasting errors.
+- **Dynamic Factor Forecasting:** Evaluation of AR(1), momentum, and mean-reversion forecasting approaches.
+- **Factor Timing:** Exploration of time-varying factor effectiveness and adaptive allocation mechanisms.
+- **Model Comparison:** Evaluation of adaptive approaches against static benchmarks using out-of-sample forecasting metrics.
+
+These components remain experimental. Preliminary results have not consistently demonstrated improvements over static benchmarks. Further investigation is required before considering them validated investment strategies.
+
 ## Repository layout
 
 ```text
