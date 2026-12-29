@@ -1,0 +1,1 @@
+policy_id,multiplier,days,net_return,benchmark_return,excess_return,annual_return,volatility,sharpe,information_ratio,max_drawdown,win_rate,gross_pnl,total_cost,net_pnl,cost_pct_initial,annual_turnover_one_way,filled_orders,partial_orders,blocked_orders,missing_marks,score_coverage,max_observed_weight,terminal_cash_weight,terminal_positions,pass,rejection

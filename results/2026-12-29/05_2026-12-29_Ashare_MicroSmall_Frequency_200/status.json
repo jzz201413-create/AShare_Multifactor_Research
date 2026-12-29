@@ -1,0 +1,19 @@
+{
+  "as_of_myt": "2026-12-29T11:56:00+08:00",
+  "formation": "2023-12-29",
+  "expected_snapshots": 61,
+  "saved_snapshots": 34,
+  "remaining_snapshots": 27,
+  "stop_window": "11:30 MYT",
+  "status": "INCOMPLETE_FORMATION",
+  "frozen_universe": false,
+  "postformation_returns_read": false,
+  "model_started": false,
+  "planned_model": "NNLS",
+  "planned_rebalance_sessions": [
+    10,
+    20
+  ],
+  "primary_test": "paired daily net return difference (20-session minus 10-session), 2x costs, 20-session circular block bootstrap, 10000 repetitions, seed 20261229",
+  "holdout_caveat": "2026 market period was examined in batch 03. Only a cross-pool historical replication, not a fresh temporal holdout. Prospective paper tracking from 2027 is needed."
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "data": {
+    "raw_dir": "inputs/raw",
+    "qfq_dir": "inputs/qfq",
+    "calendar": "inputs/calendar.txt",
+    "benchmark": "inputs/benchmark.csv",
+    "data_version": "csi1000-smallweight2023-fixed200-baostock-20261218",
+    "source_note": "Fixed seed 20261229 lower 500 ranks by disclosed ETF investment value; exclude prior fixed 200; 200 random fixed; holdings weight is proxy for smaller index weight, not market cap; no future eligibility screen. Report dated 2024-03-30; price-volume baseline; 5d embargo off split dates where applicable. Benchmark price index; dividend bias possible; no strategy recommendations.",
+    "fundamental_events_csv": null,
+    "dataset_export_manifest": null
+  },
+  "segments": {
+    "train": [
+      "2024-04-01",
+      "2025-03-27"
+    ],
+    "valid": [
+      "2025-04-01",
+      "2025-12-26"
+    ],
+    "test": [
+      "2026-01-05",
+      "2026-12-16"
+    ]
+  },
+  "factor": {
+    "instruments": "all",
+    "region": "cn",
+    "alpha158": true,
+    "windows": [
+      5,
+      10,
+      20,
+      60
+    ],
+    "min_assets": 50,
+    "min_days": 100,
+    "min_coverage": 0.85,
+    "max_correlation": 0.9,
+    "top_k": 12,
+    "kernels": 1
+  },
+  "model": {
+    "models": [
+      "ridge",
+      "nnls",
+      "random_forest",
+      "lightgbm"
+    ],
+    "seed": 42,
+    "threads": 1,
+    "min_assets": 50,
+    "params": {
+      "random_forest": {
+        "n_estimators": 50,
+        "max_depth": 6,
+        "min_samples_leaf": 20
+      },
+      "lightgbm": {
+        "num_boost_round": 100,
+        "early_stopping_rounds": 15
+      }
+    }
+  },
+  "strategy": {
+    "initial_capital": 1000000,
+    "min_cross_section": 50,
+    "top_ks": [
+      20,
+      30
+    ],
+    "rebalance_intervals": [
+      10,
+      20
+    ],
+    "weightings": [
+      "equal"
+    ],
+    "buffers": [
+      3,
+      5
+    ],
+    "max_weight": 0.12,
+    "min_scores": [
+      null
+    ],
+    "max_candidates": 32,
+    "costs": {
+      "slippage_rate": 0.0015,
+      "max_participation": 0.01
+    },
+    "criteria": {
+      "min_days": 100,
+      "min_fills": 20,
+      "max_drawdown": 0.25,
+      "require_benchmark_excess": true,
+      "stress_multiplier": 2.0,
+      "min_score_coverage": 0.8
+    },
+    "sample_note": "Fixed seed 20261229 lower 500 ranks by disclosed ETF investment value; exclude prior fixed 200; 200 random fixed; holdings weight is proxy for smaller index weight, not market cap; no future eligibility screen. Report dated 2024-03-30; price-volume baseline; 5d embargo off split dates where applicable. Benchmark price index; dividend bias possible; no strategy recommendations."
+  }
+}

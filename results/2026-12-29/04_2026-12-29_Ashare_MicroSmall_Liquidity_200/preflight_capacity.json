@@ -1,0 +1,16 @@
+{
+  "formation": "2020-12-31",
+  "raw_equities": 4139,
+  "formation_eligible": 3649,
+  "liquidity_eligible": 3647,
+  "industry_available": 3646,
+  "size_liq_counts": {
+    "('micro', 'high')": 159,
+    "('micro', 'low')": 205,
+    "('small', 'high')": 407,
+    "('small', 'low')": 322
+  },
+  "common_industry_capacity_per_cell": 125,
+  "nonzero_sectors": 33,
+  "preflight_only": true
+}

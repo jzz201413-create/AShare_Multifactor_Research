@@ -1,0 +1,32 @@
+{
+  "data_formation": "2020-12-31",
+  "seed": 20261229,
+  "n": 200,
+  "matched_sectors": 20,
+  "quotas": {
+    "B11开采专业及辅助性活动": 1,
+    "C13农副食品加工业": 1,
+    "C26化学原料和化学制品制造业": 4,
+    "C27医药制造业": 1,
+    "C29橡胶和塑料制品业": 3,
+    "C30非金属矿物制品业": 1,
+    "C33金属制品业": 2,
+    "C34通用设备制造业": 5,
+    "C35专用设备制造业": 5,
+    "C36汽车制造业": 2,
+    "C38电气机械和器材制造业": 4,
+    "C39计算机、通信和其他电子设备制造业": 6,
+    "C40仪器仪表制造业": 3,
+    "C41其他制造业": 1,
+    "E50建筑装饰、装修和其他建筑业": 1,
+    "F52零售业": 1,
+    "I65软件和信息技术服务业": 4,
+    "L72商务服务业": 2,
+    "M74专业技术服务业": 2,
+    "N78公共设施管理业": 1
+  },
+  "pool_sha256": "9ba1d85965bf2540c094f05fe8590d2dbd8f172c97e157dfc75dbf1de249b1e6",
+  "group_medians": "            float_cap_proxy  median_amount\nsize  liq                                 \nmicro high     1.253486e+09   5.841658e+07\n      low      1.151775e+09   1.921944e+07\nsmall high     2.270676e+09   8.092971e+07\n      low      2.166537e+09   1.900014e+07",
+  "strict_no_post_formation_data": true,
+  "status": "historical circulating-share proxy not exact total-cap or free-float cap"
+}

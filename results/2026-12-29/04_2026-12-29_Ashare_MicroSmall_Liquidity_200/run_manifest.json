@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_id": "strata-20201231-frozen200-v1",
+  "profile_id": "strata-20201231-frozen200-v1",
+  "status": "COMPLETE",
+  "research_outcome": "NO_VALIDATION_CANDIDATE",
+  "components": {
+    "Quant_Data": {
+      "upstream_base": "6b20042273e5ef680003926c240559cdbd9cd697",
+      "source_sha256": "8c0a4811c2c2cb871e8c703a87df982ddd6fbc00d1f4e818042406a363ddbc02"
+    },
+    "Quant_Factor": {
+      "upstream_base": "bdd6ddf798b19102263b4fc462bb6dda7401af49",
+      "source_sha256": "2910dd9c777d79e8faa59a196936fa244db02e0aafbf1a43ddd6ff03378bd240"
+    },
+    "Quant_Strategy": {
+      "upstream_base": "7899e610d868633de14fcb69f0790edaf7294cc2",
+      "source_sha256": "ba750dc6e5a8f72e9e4667c1f849c0a761e1117a8be268205b3f4a3e1336df80"
+    }
+  },
+  "artifact_dag": [
+    {
+      "stage": "data",
+      "artifact_id": "strata-20201231-frozen200-20231130-312cf1cef569c037",
+      "manifest_sha256": "3cb4f68becbfe2357e232928acd5aa10d5fc2447e6c046d08792a979ef41dd55",
+      "relative_path": "data",
+      "parent_artifact": null
+    },
+    {
+      "stage": "factor",
+      "artifact_id": "228b3243d4dd7ebe4ec7cf9d9457e700e60f1d2e1ca338f163fcb8dd63e07ba5",
+      "manifest_sha256": "6f2fa172f8ce6d3fba4ccaaf7f1e713afbe507d62ad27175f68bb216089ff9d0",
+      "relative_path": "factor",
+      "parent_artifact": "strata-20201231-frozen200-20231130-312cf1cef569c037"
+    },
+    {
+      "stage": "model",
+      "artifact_id": "f1cce87b4601ee1510157096a50114b2a091bbbdc37867f476ea4f8689ab2353",
+      "manifest_sha256": "dd5ee8a8cb3f366d9f566bb54730a98f5db759e785b2d2fe61641135a409fae5",
+      "relative_path": "model",
+      "parent_artifact": "228b3243d4dd7ebe4ec7cf9d9457e700e60f1d2e1ca338f163fcb8dd63e07ba5"
+    },
+    {
+      "stage": "strategy",
+      "artifact_id": "96eddbb75afabe105494c5452777407e4ce52462bdfde5a5e2bc02f7d5b76d7c",
+      "manifest_sha256": "138041f8ba5ab56661dfb30de2edc68a14759c67114c1de113336e66421ad88a",
+      "relative_path": "strategy",
+      "parent_artifact": "f1cce87b4601ee1510157096a50114b2a091bbbdc37867f476ea4f8689ab2353"
+    }
+  ],
+  "created_at": "2026-12-29T02:08:19.303566+00:00",
+  "warning": "Workflow complete does not mean a strategy qualified or is investable."
+}

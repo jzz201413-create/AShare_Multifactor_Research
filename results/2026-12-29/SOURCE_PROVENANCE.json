@@ -1,0 +1,293 @@
+{
+  "description": "Public-safe extracts of user-owned research outputs; source hashes fingerprint the local archived evidence and do not imply publication of provider data.",
+  "artifacts": [
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/run_manifest.json",
+      "source_artifact": "platform_run/manifest.json",
+      "source_sha256": "bd473a968d191bd92eefc0f9706847cadccbce7be3254f29cf2f495e46401c83",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/model_comparison.csv",
+      "source_artifact": "platform_run/model/model_comparison.csv",
+      "source_sha256": "72d132f19beae19521bdc3ffb2ced977a13ba74fd9de27fcbcfe8eacb1d601b1",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/model_metrics.csv",
+      "source_artifact": "platform_run/model/model_metrics.csv",
+      "source_sha256": "6d75ed8080e5ed685ba33e0804e6bc42ec82299d4b00db5a42e4da62f121474f",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/selected_factors.csv",
+      "source_artifact": "platform_run/factor/selected.csv",
+      "source_sha256": "0acf9d7e61f6cac7cc222e6f6459b76ee989687211c6fc4a596a0e4633f420f7",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/single_factor_report.csv",
+      "source_artifact": "platform_run/factor/single_factor_report.csv",
+      "source_sha256": "809c7e5f609324131ff2035f45aafeb9d74f75b49653e5c3ca3e5cf546951b1b",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/validation_comparison.csv",
+      "source_artifact": "platform_run/strategy/validation_comparison.csv",
+      "source_sha256": "e6422df11ba4ea9aa1f7152ace0557095eddaaff33b6abd7b942c229cc7b094f",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/validation_cost_stress.csv",
+      "source_artifact": "platform_run/strategy/validation_cost_stress.csv",
+      "source_sha256": "50b6db9e1c055965b8e5e7edb62862c869086bbfdb80e9a7fad41f9f1950dad1",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/profile_frozen.portable.json",
+      "source_artifact": "profile.json",
+      "source_sha256": "e31250809b6f7b3156c114d84b222d56434e83ae5e80aebadd9e040debb92797",
+      "transformation": "identical parameters; private absolute input paths replaced with relative placeholders"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/strategy_metadata.json",
+      "source_artifact": "manifest.json",
+      "source_sha256": "3de92283a332c13d01d56cc1dbb42923428aac32a2694a8e8f7074ed8bce4656",
+      "transformation": "selected run metadata, actual costs and hashes; local paths omitted"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/data_quality_summary.json",
+      "source_artifact": "data_quality.csv",
+      "source_sha256": "9b8fb8787a569ed6b38b3587e72748cdd3058469f65d39a0cfd52d0cf8a78854",
+      "transformation": "aggregate over the frozen 200; per-symbol vendor-derived observations omitted"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/run_manifest.json",
+      "source_artifact": "platform_run/manifest.json",
+      "source_sha256": "f5fd3a9a29a4b38cea74dcf6bd6e3c752f31efaef578bbeb36402bae2cbeac3f",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/model_comparison.csv",
+      "source_artifact": "platform_run/model/model_comparison.csv",
+      "source_sha256": "0a8a537a81d47be42d251e0e9b586f73147cab396bff047c215fe102f680ebbd",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/model_metrics.csv",
+      "source_artifact": "platform_run/model/model_metrics.csv",
+      "source_sha256": "499e2d0bd6deea2a8d4d7b8bbbf6cce23c6f5ce6e85ad254a3e2bc4df2bf9ab9",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/selected_factors.csv",
+      "source_artifact": "platform_run/factor/selected.csv",
+      "source_sha256": "30b8e2aa5028827a8ff729683e4e9d91249436f2a4461121f028edfdb4768153",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/single_factor_report.csv",
+      "source_artifact": "platform_run/factor/single_factor_report.csv",
+      "source_sha256": "bb85bdd455b7b8aba42a6dc66de032becb1f33be0e34b4fb870b819a66925207",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/validation_comparison.csv",
+      "source_artifact": "platform_run/strategy/validation_comparison.csv",
+      "source_sha256": "0980221e4b31453c6464db9e672d6668a4720e39a8dca95431e89cad1b951bbe",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/validation_cost_stress.csv",
+      "source_artifact": "platform_run/strategy/validation_cost_stress.csv",
+      "source_sha256": "2e148dd591641f77ae6437ec01a8e69f1cbf1d65adb86082f1fbcc4f775872bf",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/profile_frozen.portable.json",
+      "source_artifact": "profile.json",
+      "source_sha256": "589d37de4716b0d9aa1cacf8538a29e0bcfab18a5083334ee98587d28d121e2f",
+      "transformation": "identical parameters; private absolute input paths replaced with relative placeholders"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/strategy_metadata.json",
+      "source_artifact": "manifest.json",
+      "source_sha256": "138041f8ba5ab56661dfb30de2edc68a14759c67114c1de113336e66421ad88a",
+      "transformation": "selected run metadata, actual costs and hashes; local paths omitted"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/data_quality_summary.json",
+      "source_artifact": "data_quality.csv",
+      "source_sha256": "1642a87bb84c9ba0b75d818ef9097f1d166389057ddb87efff3ed089c5558b4b",
+      "transformation": "aggregate over the frozen 200; per-symbol vendor-derived observations omitted"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/universe_membership.csv",
+      "source_artifact": "universe_200.csv",
+      "source_sha256": "7e14dd56b5e964e8e14147357f964100df86d9f362d89c065a37b4fdf3b41a96",
+      "transformation": "project-selected stock IDs only; fund names/ranks/holdings values omitted"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/data_provenance.json",
+      "source_artifact": "provenance.json",
+      "source_sha256": "aa8b40d1b9bd5d399196240c30afc0ed160bb4b047699fe94f4d98c0c1849d4b",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/frozen_policy.json",
+      "source_artifact": "platform_run/strategy/frozen_policy.json",
+      "source_sha256": "359be067df9961134bab76c3db5c1e5a0f5893d57dec826fb9e2f18d08e993d0",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/test_cost_sensitivity.csv",
+      "source_artifact": "platform_run/strategy/test_cost_sensitivity.csv",
+      "source_sha256": "4b7e6a2fa2b05cf8d71aa12ba072291970685c7e1fde8babcdd37e2f387d81a5",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/execution_audit_summary.json",
+      "source_artifact": "execution_audit/summary.json",
+      "source_sha256": "86fddc2887d613572347bdc8df0372c26c0e6d9045a6a729776c214037268cf6",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/posthoc_diagnostic_summary.json",
+      "source_artifact": "summary.json",
+      "source_sha256": "14f025f21966d3199b1a3f4263e077c3a80e10fef6948506eef2675f14a8d034",
+      "transformation": "aggregate-only; removes per-security contribution records"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/universe_membership.csv",
+      "source_artifact": "frozen_pool_200.csv",
+      "source_sha256": "9ba1d85965bf2540c094f05fe8590d2dbd8f172c97e157dfc75dbf1de249b1e6",
+      "transformation": "project-selected stock IDs and research-defined cell labels only; no provider fields"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/frozen_pool_manifest.json",
+      "source_artifact": "frozen_pool_manifest.json",
+      "source_sha256": "d9919a5655bbd54ec0bcc1c84bdb8302b487866b64810437423e6e97435598d4",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/preflight_capacity.json",
+      "source_artifact": "preflight_capacity.json",
+      "source_sha256": "995d7453d536837c2e9ef63d7fc20dfb32b3d57c210e5bd015f9007e8e13501a",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/date_manifest.json",
+      "source_artifact": "date_manifest.json",
+      "source_sha256": "a6d5783b4ea31dece135bd18b6338e13daffe6f04d17aecc1fe69df09d5f738f",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/group_metrics.csv",
+      "source_artifact": "group_metrics.csv",
+      "source_sha256": "90b46c1ca287a11899e062fcd3a55301170a1007d04cc46f7f26f94e01d4c2e7",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/paired_block_bootstrap.csv",
+      "source_artifact": "paired_block_bootstrap.csv",
+      "source_sha256": "6bd77f94a66bbb5f6648954a93d8e9f3a674201e343b96c80aeed3744a98efa1",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/contrast_test_1x_net_return.csv",
+      "source_artifact": "contrast_test_1x_net_return.csv",
+      "source_sha256": "441778fed72a570d3399dea61ce4ede92007da2f628355f11ad7cc5719bb3bd2",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/contrast_test_1x_zero_stale_recovery_net_return.csv",
+      "source_artifact": "contrast_test_1x_zero_stale_recovery_net_return.csv",
+      "source_sha256": "b80bd96cb5b6744acec37c4481b23d9e59c8a5b9fd8236b5d66ec53a4a6ec590",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/contrast_test_2x_net_return.csv",
+      "source_artifact": "contrast_test_2x_net_return.csv",
+      "source_sha256": "1ae03cf460ac5c7a1112edf7415491d7304597b1a82c5594b8457a1231e662a3",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/contrast_test_2x_zero_stale_recovery_net_return.csv",
+      "source_artifact": "contrast_test_2x_zero_stale_recovery_net_return.csv",
+      "source_sha256": "62eb95e3b1fa5eab8ece0dc73d22c381bec0313b57ca80f397aa6e0341d2313b",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/contrast_valid_1x_net_return.csv",
+      "source_artifact": "contrast_valid_1x_net_return.csv",
+      "source_sha256": "ad905d0457b97fd1f6c930b73aa62371817d7d25668fdd1a44e1ee316261c4f4",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/contrast_valid_1x_zero_stale_recovery_net_return.csv",
+      "source_artifact": "contrast_valid_1x_zero_stale_recovery_net_return.csv",
+      "source_sha256": "ad905d0457b97fd1f6c930b73aa62371817d7d25668fdd1a44e1ee316261c4f4",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/contrast_valid_2x_net_return.csv",
+      "source_artifact": "contrast_valid_2x_net_return.csv",
+      "source_sha256": "d43109310c7bbfc907fd520c87b4f8598ff7d5556817e69738ff6f8349cd95b9",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/contrast_valid_2x_zero_stale_recovery_net_return.csv",
+      "source_artifact": "contrast_valid_2x_zero_stale_recovery_net_return.csv",
+      "source_sha256": "d43109310c7bbfc907fd520c87b4f8598ff7d5556817e69738ff6f8349cd95b9",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "05_2026-12-29_Ashare_MicroSmall_Frequency_200/date_manifest.json",
+      "source_artifact": "date_manifest.json",
+      "source_sha256": "00860ac25a62ab53b4072bbfec4c6013cb2dc7c0d3195e8f27f95eead456cdb6",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "05_2026-12-29_Ashare_MicroSmall_Frequency_200/formation_progress.csv",
+      "source_artifact": "collect.log",
+      "source_sha256": "6f31e94de2db6792f760644721f6046eaf8536889e3ca4cf045e2c350c6538bb",
+      "transformation": "extract of aggregate snapshot acquisition metadata from collection log; no vendor observations"
+    },
+    {
+      "published": "05_2026-12-29_Ashare_MicroSmall_Frequency_200/status.json",
+      "source_artifact": "collect.log",
+      "source_sha256": "6f31e94de2db6792f760644721f6046eaf8536889e3ca4cf045e2c350c6538bb",
+      "transformation": "summary of acquisition log and published pre-registration status"
+    },
+    {
+      "published": "05_2026-12-29_Ashare_MicroSmall_Frequency_200/PRE_REGISTRATION.zh.md",
+      "source_artifact": "PRE_REGISTRATION.md",
+      "source_sha256": "5eedfda92a392b6a03f791756ab68d09c21f1dd79feb0d8cd60071153f0e4caf",
+      "transformation": "byte-for-byte copy of aggregate research output"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/factor_metadata.json",
+      "source_artifact": "platform_run/factor/manifest.json",
+      "source_sha256": "1ea538ed93979f3fe14b7b66348fb40d67b7badbde6aae32fa52568637d42324",
+      "transformation": "configuration, version, artifact hashes and split metadata only; local paths omitted"
+    },
+    {
+      "published": "03_2026-12-29_CSI1000_LowWeight_200/model_metadata.json",
+      "source_artifact": "platform_run/model/manifest.json",
+      "source_sha256": "feb298466ba1167026e7e953be7ad049a72ccd078c68fb02d0d8555245198b49",
+      "transformation": "configuration, version, artifact hashes and split metadata only; local paths omitted"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/factor_metadata.json",
+      "source_artifact": "platform_run/factor/manifest.json",
+      "source_sha256": "6f2fa172f8ce6d3fba4ccaaf7f1e713afbe507d62ad27175f68bb216089ff9d0",
+      "transformation": "configuration, version, artifact hashes and split metadata only; local paths omitted"
+    },
+    {
+      "published": "04_2026-12-29_Ashare_MicroSmall_Liquidity_200/model_metadata.json",
+      "source_artifact": "platform_run/model/manifest.json",
+      "source_sha256": "dd5ee8a8cb3f366d9f566bb54730a98f5db759e785b2d2fe61641135a409fae5",
+      "transformation": "configuration, version, artifact hashes and split metadata only; local paths omitted"
+    }
+  ]
+}

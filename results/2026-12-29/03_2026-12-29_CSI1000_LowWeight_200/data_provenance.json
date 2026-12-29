@@ -1,0 +1,33 @@
+{
+  "source": "Southern CSI1000 ETF 512100 2023 annual report section 8.3.1 index investments, portfolio 2023-12-31, published 2024-03-30",
+  "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-03-30/512100_20240330_Y64O.pdf",
+  "pdf_sha256": "cb3160f886046dd04a193dfb2e5cbc2ec4aa1f422e08430d1726ec37490a14f0",
+  "full_holdings_parsed": 1000,
+  "eligible_after_disjoint": 500,
+  "sampling": "Fixed seed 20261229 lower 500 ranks by disclosed ETF investment value; exclude prior fixed 200; 200 random fixed; holdings weight is proxy for smaller index weight, not market cap; no future eligibility screen",
+  "sample_sha256": "7e14dd56b5e964e8e14147357f964100df86d9f362d89c065a37b4fdf3b41a96",
+  "start": "2023-12-01",
+  "end": "2026-12-18",
+  "provider": "BaoStock raw=3, qfq=2, official benchmark CSI1000 000852 via AKShare",
+  "train": [
+    "2024-04-01",
+    "2025-03-27"
+  ],
+  "valid": [
+    "2025-04-01",
+    "2025-12-26"
+  ],
+  "test": [
+    "2026-01-05",
+    "2026-12-16"
+  ],
+  "benchmark": "CSI1000 price index 000852 via AKShare index_hist_csindex",
+  "benchmark_source": "https://www.csindex.com.cn/",
+  "benchmark_rows": 739,
+  "raw_rows": 147257,
+  "qfq_rows": 147257,
+  "total_suspension_days": 177,
+  "st_days": 2448,
+  "symbols_with_missing_sessions": 3,
+  "sampling_note": "Fixed seed 20261229 lower 500 ranks by disclosed ETF investment value; exclude prior fixed 200; 200 random fixed; holdings weight is proxy for smaller index weight, not market cap; no future eligibility screen. Report dated 2024-03-30; price-volume baseline; 5d embargo off split dates where applicable. Benchmark price index; dividend bias possible; no strategy recommendations."
+}

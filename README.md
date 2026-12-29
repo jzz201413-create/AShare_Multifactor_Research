@@ -29,6 +29,10 @@ Experimental research includes:
 
 These components remain experimental. Preliminary results have not consistently demonstrated improvements over static benchmarks. Further investigation is required before considering them validated investment strategies.
 
+## Latest research archive (2026-12-29)
+
+[Micro/small-cap A-share experiments — batches 03–05](results/2026-12-29/README.md): frozen 200-stock CSI1000 ETF lower-weight and industry-matched size/liquidity pools, factor and model comparisons, validation rejection and cost-sensitive out-of-sample diagnostics, plus an unfinished preregistered frequency study. **No robust alpha was confirmed.** The curated publication includes aggregate research outputs and reproducibility metadata only; raw market data remains local.
+
 ## Repository layout
 
 ```text

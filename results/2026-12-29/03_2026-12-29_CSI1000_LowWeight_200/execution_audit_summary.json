@@ -1,0 +1,16 @@
+{
+  "validation_selected": {
+    "fills": 637,
+    "flagged_records": 9,
+    "total_filled_notional": 32750479.20402816,
+    "flagged_notional": 527004.0,
+    "warning": "Conservative close-limit screening; not proof of inability or ability to fill. Official exceptional rules and actual closing auction queue still need verification."
+  },
+  "test_selected": {
+    "fills": 751,
+    "flagged_records": 14,
+    "total_filled_notional": 27363640.174736246,
+    "flagged_notional": 556838.0,
+    "warning": "Conservative close-limit screening; not proof of inability or ability to fill. Official exceptional rules and actual closing auction queue still need verification."
+  }
+}
