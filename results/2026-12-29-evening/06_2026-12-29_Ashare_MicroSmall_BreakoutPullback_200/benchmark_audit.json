@@ -1,0 +1,49 @@
+{
+  "official_url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000852&startDate=20170929&endDate=20201231",
+  "http_status": 200,
+  "original_rows": 792,
+  "rows": 791,
+  "extra_nontrading_row": "2018-06-18, open absent, confirmed exchange holiday",
+  "holiday_evidence": [
+    "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/general/c/c_20180606_4567900.shtml",
+    "https://www.szse.cn/disclosure/notice/general/t20171222_502255.html"
+  ],
+  "first_date": "2017-09-29",
+  "last_date": "2020-12-31",
+  "sha256_raw": "8bf5fe5ef0bc96b47919230838fd4f48516a2f0cf3acb8580fedbb829bb3f9eb",
+  "comparison": {
+    "open": {
+      "valid": 791,
+      "missing": 0,
+      "max_absolute_index_points": 0.005000000000109139,
+      "max_relative": 1.1682911755794834e-06,
+      "mean_absolute": 0.0024544879898797767,
+      "largest_discrepancy_date": "2017-10-12"
+    },
+    "high": {
+      "valid": 791,
+      "missing": 0,
+      "max_absolute_index_points": 0.005000000000109139,
+      "max_relative": 1.1257673511178012e-06,
+      "mean_absolute": 0.0025338811630819013,
+      "largest_discrepancy_date": "2017-09-29"
+    },
+    "low": {
+      "valid": 791,
+      "missing": 0,
+      "max_absolute_index_points": 0.005000000000109139,
+      "max_relative": 1.1682911755794834e-06,
+      "mean_absolute": 0.0024241466498333857,
+      "largest_discrepancy_date": "2017-10-20"
+    },
+    "close": {
+      "valid": 791,
+      "missing": 0,
+      "max_absolute_index_points": 0.005000000000109139,
+      "max_relative": 1.147911890875264e-06,
+      "mean_absolute": 0.0025194690265500632,
+      "largest_discrepancy_date": "2017-10-19"
+    }
+  },
+  "passes_rounding_tolerance": true
+}

@@ -1,0 +1,43 @@
+{
+  "qlib": "0.9.7",
+  "version": "0.3.0",
+  "label_expression": "Ref($close,-2)/Ref($close,-1)-1",
+  "selection_split": "train",
+  "label_offset": 2,
+  "candidate_count": 177,
+  "requested_candidate_count": 178,
+  "excluded_factors": {
+    "VWAP0": [
+      "vwap"
+    ]
+  },
+  "fundamental_candidate_count": 0,
+  "selected_count": 12,
+  "dependencies": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "pyarrow": "26.0.1"
+  },
+  "source_hashes": {
+    "model_pipeline.py": "e6df5d92f6a24ee5fb16a4c026c11300c8a79436c9fef1645f9c5dd5fd704599",
+    "catalog.py": "32a54bd43fd7a0b17da7833a37648b7b7dc051ff29bb8504d398960ae35abd1b",
+    "cli.py": "f061bd52fc86d74e80aa6e269b56cd156991ac8a0f632282b6b90a47cccfd993",
+    "pipeline.py": "9296aa810151cc71181d9ebf887da6918cbdb9ff58a619ae34dce4f29d46c390",
+    "model_data.py": "3db6df84a8af743a9aaf9b02dd2f631baf88af84ba04917c13a0825e31e9e10d",
+    "__init__.py": "46f82676d4285b6aa0c8186e9813aeade9b7f4a711044faaf746402dbfd958d7",
+    "evaluate.py": "8f462940f5a16c780bd0fc1f26bc04a2f601b4680f0ca6ca4e70351b1d964e23",
+    "models.py": "115d19bf9aaf831da944e142661eb5628501fd03af206a7391d787834dea4518",
+    "provider.py": "b33b0725321c8fdb4f87cc5419ceadb8610ff8479411f65994b4412b0458b8dc",
+    "config.py": "ed27a95fc98f433ccc062cb48cff19d9d73429e4a988a1210f74f36ac9f5e039",
+    "fundamentals.py": "c90dffa448f50cfcf0af2060136c5d6d1ef245d1f7a4b2be0ba98294ec6281cc"
+  },
+  "checksums": {
+    "single_factor_report.csv": "25750f6a9798979fbd5f5d18b2defbe6f491ff20567eb7aae71f747954223962",
+    "catalog.csv": "5b73343a714ea25de06a5a5c49549af90533421fb538fd5e27d0c50fd90ec1d9",
+    "summary.csv": "fa089e54c0b181bc6b72df8a4f9ea124bf5929fbc9f40a3e745c3490c10f642d",
+    "selected.csv": "e9e328f38e622646002ac5df4372fc5e063817ff49691872722d9662ca26b04b",
+    "daily_metrics.parquet": "bbe368f6a1124dcb7f85200744bbd4e922663769b149ff8672b34b59039dc496",
+    "factors.parquet": "97831bb179db33ed6f01fb0b9d1635501c1a41a2a3185cef6f2497a7c6050173",
+    "labels_research_only.parquet": "db70ba4e4b19c642b99e9f485d9e1cef854c71b3555fb0025309f4727d0a5f71"
+  }
+}

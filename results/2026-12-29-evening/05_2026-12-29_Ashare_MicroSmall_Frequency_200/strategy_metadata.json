@@ -1,0 +1,54 @@
+{
+  "run_id": "7be4196d1eb7298addd58f815d75646f02d995e35fbb9a17b9f616619541c091",
+  "created_at": "2026-12-29T10:35:23.122070+00:00",
+  "status": "TEST_CRITERIA_FAILED",
+  "test_evaluated": true,
+  "upstream_manifest_sha256": "027c7807e8276b5b58a7c0c7490433836e204eb31209202d986775a03035e6d8",
+  "software": {
+    "quant_strategy": "0.1.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3"
+  },
+  "source_hashes": {
+    "data.py": "da938428a33365942220845b4127d36db1f69ced9a9463e3e83a73b57aef297b",
+    "portfolio.py": "57304e33887c8cc50e10163402f8663858909332bd5413dc2aa640ad38dfeadc",
+    "cli.py": "422dfc61d0c6d10fcfb967e567debf2c121f3ca9198f56db9232c436b71ad160",
+    "metrics.py": "0cb337077f8e433ac6246b377463b3ff6ad4fad44981c272c505ab3d15e04b66",
+    "dashboard.py": "4b9879363d8989414158fa886f79dbd1b6a85c86c6ec8a1c16675f0e2cc3dc72",
+    "__init__.py": "d899e1124725bafcee49634f4d4032e1d26d5ae5a69c9cb0a135d829ac10e876",
+    "engine.py": "3e0edd3c023222a29656e5828c62b024597d796d62be9826c4381d96fc7b2820",
+    "config.py": "f9545157f075ff5a651daf52d24b623472c34c5f4937da2eaecceb94fe9aece6",
+    "research.py": "1c7eaf42607b90fc7528fdeb4e775585e0559e27b5aff0503cbecf7fd5b34a98"
+  },
+  "checksums": {
+    "validation_cost_stress.csv": "ecd15e8ccf787dcc3708fe0299b9728a20f2574648c04898761d6e52208fe9bd",
+    "analysis_prompt.md": "575150eb7ef31c7d0c3faf11644a28b0bea31cee78172129873c86ddfd554fde",
+    "validation_comparison.csv": "d074e150a4c3c874bbfad9fff07972fd250a4d089734e1733d20672a2d8fc514",
+    "frozen_policy.json": "10a1465291ce85b273ffafaac217396414882bb4581dae85db69b80f6f2e46c7",
+    "ai_evidence.json": "322a8ffa6996e94da8ab4d914e587cbf2d8e3aa56c7a27470db986ff6ef8f40a",
+    "test_cost_sensitivity.csv": "aa9fcf64f9fec1e971087d52f10066a90bb12b53dcd9ab3964c73de4f87e3465",
+    "validation_selected/trade_log.csv": "093644ffaf37cb7ce829c1ee74178dbc8db99bf7d9bec2038e97f472324f7b42",
+    "validation_selected/monthly_returns.csv": "e5c28a2ddc38bd8b8e3f760514ec61fb75ca5ca2a5031455d6369c4f2b89b9b3",
+    "validation_selected/instrument_attribution.csv": "5f963e4ee4d772e7432522108fcb217b340551222ff7190f2fad6092f2d16ed4",
+    "validation_selected/daily_holdings.parquet": "25bcab4b55ae29667cbe7190ca87ce19bda5a25585e62340d9fea9b5a9dbf64d",
+    "validation_selected/instrument_daily_attribution.parquet": "35d3d2902047653aa0c1497dd93d7ac9d5ef46b1abd5a92516c3622433448434",
+    "validation_selected/daily_returns.csv": "0f9b36e152c179c181a121bd575b8a6d3c5c62871c804901dd55533df257dce0",
+    "test_selected/trade_log.csv": "78b4fbe579988605e8df9bd60232bfa1e3a5672134496a07deb1a063bb3acd74",
+    "test_selected/monthly_returns.csv": "c3e653b05fd0c00c570d6e82245839752f75f7ab829c252cdbad7131baf33ea3",
+    "test_selected/instrument_attribution.csv": "98673a923deab048f0bdb71fdb236f3dc8ca8c2a16a566135f228bee27e5e5ca",
+    "test_selected/daily_holdings.parquet": "c823f2e0f02f11504ee21ba014c8d2b04cc6af26e7e69ce43ec026a5d1d84005",
+    "test_selected/instrument_daily_attribution.parquet": "eca1008198e005cad145dd0c559303df262f58b391951915f6d364e3741c6f64",
+    "test_selected/daily_returns.csv": "3a2b80bd9cbb9a6ae707113b243673d0603138d6df9d2be864efbb8989c11930"
+  },
+  "effective_costs": {
+    "commission_rate": 0.0003,
+    "minimum_commission": 5.0,
+    "transfer_rate": 1e-05,
+    "stamp_sell_rate": 0.0005,
+    "pre_20230828_stamp_sell_rate": 0.001,
+    "slippage_rate": 0.0015,
+    "lot_size": 100,
+    "max_participation": 0.01,
+    "lock_tolerance_pct": 0.35
+  }
+}

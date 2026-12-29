@@ -1,0 +1,96 @@
+{
+  "stage": "coverage and matching only; no return/label calculation",
+  "counts": [
+    {
+      "year": 2018,
+      "comparison": "non_event",
+      "signal_events": 13,
+      "signal_days": 13,
+      "within_year_matched": 12,
+      "within_year_days": 12,
+      "exact_industry": 8,
+      "min_events_and_days": false
+    },
+    {
+      "year": 2018,
+      "comparison": "breakout_only",
+      "signal_events": 13,
+      "signal_days": 13,
+      "within_year_matched": 6,
+      "within_year_days": 6,
+      "exact_industry": 2,
+      "min_events_and_days": false
+    },
+    {
+      "year": 2018,
+      "comparison": "consolidation",
+      "signal_events": 13,
+      "signal_days": 13,
+      "within_year_matched": 12,
+      "within_year_days": 12,
+      "exact_industry": 2,
+      "min_events_and_days": false
+    },
+    {
+      "year": 2019,
+      "comparison": "non_event",
+      "signal_events": 29,
+      "signal_days": 25,
+      "within_year_matched": 25,
+      "within_year_days": 22,
+      "exact_industry": 16,
+      "min_events_and_days": false
+    },
+    {
+      "year": 2019,
+      "comparison": "breakout_only",
+      "signal_events": 29,
+      "signal_days": 25,
+      "within_year_matched": 18,
+      "within_year_days": 15,
+      "exact_industry": 1,
+      "min_events_and_days": false
+    },
+    {
+      "year": 2019,
+      "comparison": "consolidation",
+      "signal_events": 29,
+      "signal_days": 25,
+      "within_year_matched": 21,
+      "within_year_days": 19,
+      "exact_industry": 7,
+      "min_events_and_days": false
+    },
+    {
+      "year": 2020,
+      "comparison": "non_event",
+      "signal_events": 35,
+      "signal_days": 29,
+      "within_year_matched": 35,
+      "within_year_days": 29,
+      "exact_industry": 30,
+      "min_events_and_days": false
+    },
+    {
+      "year": 2020,
+      "comparison": "breakout_only",
+      "signal_events": 35,
+      "signal_days": 29,
+      "within_year_matched": 24,
+      "within_year_days": 20,
+      "exact_industry": 3,
+      "min_events_and_days": false
+    },
+    {
+      "year": 2020,
+      "comparison": "consolidation",
+      "signal_events": 35,
+      "signal_days": 29,
+      "within_year_matched": 35,
+      "within_year_days": 29,
+      "exact_industry": 14,
+      "min_events_and_days": false
+    }
+  ],
+  "pair_sha256": "0ee3002fa63987a0b8fac1da074d9d96fdd3242c68280895f5050e646eb2b550"
+}

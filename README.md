@@ -31,6 +31,8 @@ These components remain experimental. Preliminary results have not consistently 
 
 ## Latest research archive (2026-12-29)
 
+**Evening close:** [Completed batches 05–06](results/2026-12-29-evening/README.md) — fixed NNLS rebalancing frequency and breakout/pullback matched-event studies; neither confirms alpha. Aggregate tables, frozen settings and portable research kernels are included. The morning archive below remains a historical checkpoint.
+
 [Micro/small-cap A-share experiments — batches 03–05](results/2026-12-29/README.md): frozen 200-stock CSI1000 ETF lower-weight and industry-matched size/liquidity pools, factor and model comparisons, validation rejection and cost-sensitive out-of-sample diagnostics, plus an unfinished preregistered frequency study. **No robust alpha was confirmed.** The curated publication includes aggregate research outputs and reproducibility metadata only; raw market data remains local.
 
 ## Repository layout

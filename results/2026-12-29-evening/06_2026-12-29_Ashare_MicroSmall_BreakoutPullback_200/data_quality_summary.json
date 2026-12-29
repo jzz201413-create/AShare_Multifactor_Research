@@ -1,0 +1,11 @@
+{
+  "n_stocks": 200,
+  "rows_per_layer": 158200,
+  "lead_missing": 0,
+  "inner_missing": 0,
+  "terminal_missing": 0,
+  "strict_clean_time_data": true,
+  "note": "terminal absence requires issuer official delist verification, never imputed; ST and exceptional period notices must be independently audited before labels",
+  "n_st_symbols": 3,
+  "st_stock_days": 1163
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "data": {
+    "raw_dir": "inputs/raw",
+    "qfq_dir": "inputs/qfq",
+    "calendar": "inputs/calendar.txt",
+    "benchmark": "inputs/benchmark.csv",
+    "data_version": "batch05-20231229-frozen200-20261218",
+    "source_note": "Fixed 2023-12-29 PIT formation, 200 stocks, 22 matched industries, circulated-share proxy, 2024 train, 2025 validation, 2026 historical cross-pool replication only; CSI1000 price-index reference; no prospective confirmation."
+  },
+  "segments": {
+    "train": [
+      "2024-01-02",
+      "2024-12-24"
+    ],
+    "valid": [
+      "2025-01-02",
+      "2025-12-24"
+    ],
+    "test": [
+      "2026-01-05",
+      "2026-12-11"
+    ]
+  },
+  "factor": {
+    "instruments": "all",
+    "region": "cn",
+    "alpha158": true,
+    "windows": [
+      5,
+      10,
+      20,
+      60
+    ],
+    "min_assets": 50,
+    "min_days": 100,
+    "min_coverage": 0.85,
+    "max_correlation": 0.9,
+    "top_k": 12,
+    "kernels": 1
+  },
+  "model": {
+    "models": [
+      "nnls"
+    ],
+    "seed": 42,
+    "threads": 1,
+    "min_assets": 50,
+    "params": {}
+  },
+  "strategy": {
+    "initial_capital": 1000000,
+    "min_cross_section": 50,
+    "top_ks": [
+      20
+    ],
+    "rebalance_intervals": [
+      10,
+      20
+    ],
+    "weightings": [
+      "equal"
+    ],
+    "buffers": [
+      3
+    ],
+    "max_weight": 0.12,
+    "min_scores": [
+      null
+    ],
+    "max_candidates": 2,
+    "costs": {
+      "slippage_rate": 0.0015,
+      "max_participation": 0.01
+    },
+    "criteria": {
+      "min_days": 100,
+      "min_fills": 20,
+      "max_drawdown": 0.25,
+      "require_benchmark_excess": true,
+      "stress_multiplier": 2.0,
+      "min_score_coverage": 0.8
+    },
+    "sample_note": "Fixed 2023-12-29 PIT formation, 200 stocks, 22 matched industries, circulated-share proxy, 2024 train, 2025 validation, 2026 historical cross-pool replication only; CSI1000 price-index reference; no prospective confirmation.",
+    "models": [
+      "nnls"
+    ]
+  }
+}

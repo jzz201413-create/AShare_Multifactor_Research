@@ -1,0 +1,9 @@
+run,filled,order_rows,cash_nav_ok,missing_or_suspended,capacity_over_1pct,late_signal,fee_mismatch,same_day_buy_sell,post_public_delist_buy,same_day_delist_buy,directional_close_limit_warning,flat_directional_lock,buy_on_final_day
+test_10d_1x,577,705,True,0,0,0,0,0,2,0,12,0,0
+test_10d_2x,572,705,True,0,0,0,0,0,2,0,12,0,0
+test_20d_1x,364,395,True,0,0,0,0,0,2,0,7,0,0
+test_20d_2x,360,395,True,0,0,0,0,0,2,0,7,0,0
+valid_10d_1x,707,760,True,0,0,0,0,0,0,0,12,0,0
+valid_10d_2x,702,760,True,0,0,0,0,0,0,0,12,0,0
+valid_20d_1x,398,415,True,0,0,0,0,0,0,0,4,0,0
+valid_20d_2x,397,415,True,0,0,0,0,0,0,0,4,0,0

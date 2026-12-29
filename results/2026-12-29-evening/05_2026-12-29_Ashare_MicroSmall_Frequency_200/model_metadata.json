@@ -1,0 +1,78 @@
+{
+  "segments": {
+    "train": [
+      "2024-01-02",
+      "2024-12-24"
+    ],
+    "valid": [
+      "2025-01-02",
+      "2025-12-24"
+    ],
+    "test": [
+      "2026-01-05",
+      "2026-12-11"
+    ]
+  },
+  "label_expression": "Ref($close,-2)/Ref($close,-1)-1",
+  "label_offset": 2,
+  "model_parameters": {
+    "nnls": {
+      "estimator": "nnls",
+      "fit_intercept": true,
+      "include_valid": false
+    }
+  },
+  "model_registry": [
+    {
+      "name": "nnls",
+      "family": "linear",
+      "implementation": "qlib.contrib.model.linear.LinearModel"
+    }
+  ],
+  "seed": 42,
+  "threads": 1,
+  "min_assets": 50,
+  "source_hashes": {
+    "model_pipeline.py": "e6df5d92f6a24ee5fb16a4c026c11300c8a79436c9fef1645f9c5dd5fd704599",
+    "catalog.py": "32a54bd43fd7a0b17da7833a37648b7b7dc051ff29bb8504d398960ae35abd1b",
+    "cli.py": "f061bd52fc86d74e80aa6e269b56cd156991ac8a0f632282b6b90a47cccfd993",
+    "pipeline.py": "9296aa810151cc71181d9ebf887da6918cbdb9ff58a619ae34dce4f29d46c390",
+    "model_data.py": "3db6df84a8af743a9aaf9b02dd2f631baf88af84ba04917c13a0825e31e9e10d",
+    "__init__.py": "46f82676d4285b6aa0c8186e9813aeade9b7f4a711044faaf746402dbfd958d7",
+    "evaluate.py": "8f462940f5a16c780bd0fc1f26bc04a2f601b4680f0ca6ca4e70351b1d964e23",
+    "models.py": "115d19bf9aaf831da944e142661eb5628501fd03af206a7391d787834dea4518",
+    "provider.py": "b33b0725321c8fdb4f87cc5419ceadb8610ff8479411f65994b4412b0458b8dc",
+    "config.py": "ed27a95fc98f433ccc062cb48cff19d9d73429e4a988a1210f74f36ac9f5e039",
+    "fundamentals.py": "c90dffa448f50cfcf0af2060136c5d6d1ef245d1f7a4b2be0ba98294ec6281cc"
+  },
+  "dependencies": {
+    "quant-factor": "0.3.0",
+    "pyqlib": "0.9.7",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.10.0",
+    "lightgbm": "4.7.0",
+    "joblib": "1.6.0",
+    "pyarrow": "26.0.1",
+    "mlflow": "3.19.0"
+  },
+  "training_split": "train",
+  "early_stop_split": "valid",
+  "test_used_in_fit": false,
+  "preprocessing_fit_split": "train",
+  "model_count": 1,
+  "feature_count": 12,
+  "prediction_rows": 140479,
+  "checksums": {
+    "learning_curves.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "model_comparison.csv": "2871c387119d40a39157405635d7056f2bede4a67dd4bfb175da403f55c7f755",
+    "preprocessing.json": "456983a3b82895717d0b8107734071288a1ae95f2ff4d3c54b541c5722bf185f",
+    "daily_model_metrics.parquet": "46616077a56a1b3ef0ca7b476b1dd8f8de5f38bcd907f518b490bf112d959c08",
+    "predictions.parquet": "0ca43c0c42d0ea8785fb0ffb478b0063f7d2ba3bc16e78f25ce3408566d8d0c0",
+    "feature_importance.csv": "c3f35841ff2851213bad7dd094464e9cca75563ce021a8f145de3b267ce51e51",
+    "test_predictions.parquet": "4f47e22dab080fee60eefd3956a572af6a0331de1103d2863e85037ae1d34db8",
+    "model_metrics.csv": "cf0cb50037005810a9e6bec60a6096ea75ef37c5796194a84ab19b96ffd0d948",
+    "models/nnls.joblib": "6066425d48570a67bbb4ce0bc71ace4a056916f46613a839c22fd6f524995144"
+  },
+  "warning": "Research only; no investment performance claims."
+}

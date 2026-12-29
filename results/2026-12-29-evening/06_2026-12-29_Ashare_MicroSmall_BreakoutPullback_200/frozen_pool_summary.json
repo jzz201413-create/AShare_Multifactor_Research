@@ -1,0 +1,32 @@
+{
+  "data_formation": "2017-12-29",
+  "seed": 20261229,
+  "n": 200,
+  "matched_sectors": 20,
+  "quotas": {
+    "C13农副食品加工业": 1,
+    "C17纺织业": 1,
+    "C18纺织服装、服饰业": 1,
+    "C19皮革、毛皮、羽毛及其制品和制鞋业": 1,
+    "C21家具制造业": 1,
+    "C26化学原料和化学制品制造业": 6,
+    "C27医药制造业": 3,
+    "C29橡胶和塑料制品业": 2,
+    "C30非金属矿物制品业": 1,
+    "C32有色金属冶炼和压延加工业": 1,
+    "C33金属制品业": 2,
+    "C34通用设备制造业": 3,
+    "C35专用设备制造业": 5,
+    "C36汽车制造业": 3,
+    "C38电气机械和器材制造业": 4,
+    "C39计算机、通信和其他电子设备制造业": 6,
+    "C40仪器仪表制造业": 2,
+    "E48土木工程建筑业": 1,
+    "E50建筑装饰、装修和其他建筑业": 1,
+    "I65软件和信息技术服务业": 5
+  },
+  "pool_sha256": "cc361b721bde048d97de5e02623d99b9f8e22f8af1de385f1f78e55b7efa9c4b",
+  "group_medians": "            float_cap_proxy  median_amount\nsize  liq                                 \nmicro high     8.369250e+08    44950429.75\n      low      9.363673e+08    19159676.25\nsmall high     2.121509e+09    46836701.25\n      low      2.015354e+09    18108371.75",
+  "strict_no_post_formation_data": true,
+  "status": "historical circulating-share proxy not exact total-cap or free-float cap"
+}
