@@ -131,3 +131,7 @@ The source code is released under the MIT License. This license does not grant r
 ## Disclaimer
 
 This repository is intended for academic and methodological research. It does not provide investment advice, a recommendation to trade, or a guarantee of profitability. The authors make no warranty regarding data completeness, code fitness, or research outcomes.
+
+## Archived machine-learning experiments (2026-12-30)
+
+[Research archive: JEPA, representation geometry, tutoring and SADL](results/2026-12-30-ml-archive/README.md). Experimental branch only; no validated trading alpha is claimed.
